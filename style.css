@@ -1,0 +1,232 @@
+:root{
+    --gray:#6c6969;
+    --green:#009660;
+    --white:#e9e9e9;
+    --black:#0c0c0c;
+    --lgray:#716f6f;
+}
+
+@font-face {
+    font-family: chacha;
+    src:url(./);
+}
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color:var(--white);
+}
+
+body{
+    background-color: var(--black);
+}
+
+.green {
+    color: var(--green);
+}
+.lgray {
+    color: var(--lgray);
+}
+nav{
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    padding: 15px 70px;
+   
+}
+.nav1{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    width: 300px;
+}
+.nav2{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+     gap: 40px;
+}
+.nav2 h4{
+    font-size: 20px;
+    font-weight: 100px;
+    font-family: monospace;
+}
+
+.nav2 h4 i{
+    font-size: 10px;
+}
+.nav1 img{
+    height: 45px;
+}
+.nav2 h5 {
+    font-size: 20px;
+    display: none;
+}
+.nav3{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+.nav3 h4 {
+    font-size: 20px;
+    font-weight: 100px;
+    font-family: monospace;
+}
+.nav3 h5 {
+    font-size: 20px;
+    display: none;
+}
+main{
+    padding-top: 100px;
+}
+
+
+
+.section1{
+     display: flex;
+     align-items: flex-start;
+     justify-content:space-between;
+      padding: 15px 70px;
+      font-family: hell;    
+}
+
+.section1 .left{
+   
+    width: 41%;
+}
+
+.section1 .left h1{
+    font-size: 45px;
+}
+
+
+.section1 .left .tags{
+    display: flex;
+    align-items: center;
+    gap: 5px 5px;
+    flex-wrap: wrap;
+    margin: 30px 0 ;
+}
+
+.left .price{
+    font-size: 20px;
+    font-weight: 800;
+}
+.section1 .left .tags h4{
+    padding: 10px 20px;
+    border-radius: 4px;
+    white-space: nowrap;
+    background-color: var(--gray);
+}
+.section1 .left .cta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+.cta button{
+    background: var(--green);
+    padding: 20px 60px;
+    border-radius: 5px;
+    border: none;
+    font-size: 15px;
+
+}
+.cta button:ntn-child(2){
+    background-color: var(--gray);
+}
+/* .section1 .left .tags h4 .lgray{
+    font-size: 10px;
+} */
+ .section1 .right .right-in{
+    width: 650px;
+    border-radius: 9px;
+    overflow: hidden;
+}
+.section1 .right .right-in .image{
+    width: 100%;
+}
+.section1 .right .right-in .image img{
+    width: 100%;
+}
+.section1 .right .right-in .image-bottom{
+    padding: 20px;
+    background-color: var(--gray);
+    padding-top: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap:10px;
+    
+}
+ .right-in .image-bottom h4{
+    background-color: #151515 ;
+    padding: 10px 15px;
+    border-radius: 5px;
+    width: 45%;
+ }
+ @media(max-width:1400px){
+    .section1 .left h1{
+        font-size: 3.5vw;
+    }
+
+ }
+ @media(max-width:800px){
+    main{
+        padding-top: 50px;
+    }
+    .section1{
+        flex-direction: column-reverse;
+        padding: 15px 5vw;
+    }
+    .section1 .left{
+       width: 100%;
+       margin-top: 30px;
+    }
+    .section1 .left h1{
+        font-size: 33px;
+    }
+    .section1 .right .right-in{
+        width: 100%;
+        border-radius: 5px;
+        overflow: hidden;
+    }
+
+ }
+ @media(max-width:800px){
+    .section1 .left h1{
+        font-size: 5vw;
+    }
+
+ }
+
+ .section2{
+    padding: 100px 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column; 
+}
+
+.section2 h1{
+    font-family: hello;
+    font-size: 150px;
+    background-image: url(https://plus.unsplash.com/premium_photo-1701534008693-0eee0632d47a?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8d2Vic2l0ZSUyMGJhY2tncm91bmR8ZW58MHx8MHx8fDA%3D);
+    background-size: cover ;
+    background-clip: text;
+    color: transparent;
+}
+
+.section2 h3{
+    font-size: 50px;
+    font-family: hell;
+    text-transform: capitalize;
+    letter-spacing: -1px;
+}
